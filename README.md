@@ -44,6 +44,12 @@ Download all available profile photos from a chat.
 
 Display download statistics.
 
+---
+
+### `.help`
+
+Display a list of all available commands and their basic usage.
+
 ## Requirements
 
 - Python 3.9+
