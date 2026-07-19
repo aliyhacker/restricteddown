@@ -234,7 +234,7 @@ async def handler_rsave(event):
                     )
                     return
             if not arg:
-                await client.send_message(event.chat_id, "Please reply to a media file or provide a URL in the format: .rsave <t.me link>"
+                await client.send_message(event.chat_id, "Please reply to a media file or provide a URL in the format: .rsave <t.me link>")
                 return
 
             link = arg.strip()
